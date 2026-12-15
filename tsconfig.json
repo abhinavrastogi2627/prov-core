@@ -1,0 +1,15 @@
+{
+  // Type-checks the whole repository. Emit is each package's business, so this
+  // config carries none — it exists so that tests and examples are checked by
+  // something, which until now nothing did.
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true
+  },
+  "include": [
+    "packages/*/src/**/*",
+    "packages/*/tests/**/*",
+    "examples/**/*",
+    "vitest.config.ts"
+  ]
+}

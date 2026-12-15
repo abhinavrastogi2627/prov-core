@@ -1,0 +1,20 @@
+{
+  "name": "@dataprovenance/prov-mcp",
+  "version": "0.1.0",
+  "description": "MCP server exposing W3C PROV construction, validation, and serialization tools for AI agents",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "prov-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@dataprovenance/prov-core": "*",
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "license": "MIT",
+  "files": ["dist"]
+}

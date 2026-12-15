@@ -1,0 +1,52 @@
+{
+  "chain": [
+    {
+      "data_hash": "1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a",
+      "owner": "0x742d35Cc6634C0532925a3b844Bc454e4438f44e",
+      "timestamp": 1700000000,
+      "data_type": "dataset",
+      "storage_ref": null,
+      "status": 0,
+      "accessors": [],
+      "transformations": [
+        {
+          "description": "Merged the two surveys",
+          "new_data_hash": "5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e"
+        }
+      ],
+      "parents": []
+    },
+    {
+      "data_hash": "5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e",
+      "owner": "0x742d35Cc6634C0532925a3b844Bc454e4438f44e",
+      "timestamp": 1700000300,
+      "data_type": "dataset",
+      "storage_ref": null,
+      "status": 1,
+      "accessors": [],
+      "transformations": [],
+      "parents": [
+        "1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a",
+        "4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d"
+      ]
+    },
+    {
+      "data_hash": "4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d",
+      "owner": "0x742d35Cc6634C0532925a3b844Bc454e4438f44e",
+      "timestamp": 1700000050,
+      "data_type": "dataset",
+      "storage_ref": null,
+      "status": 0,
+      "accessors": [],
+      "transformations": [
+        {
+          "description": "Merged the two surveys",
+          "new_data_hash": "5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e"
+        }
+      ],
+      "parents": []
+    }
+  ],
+  "depth": 3,
+  "root": "1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "@dataprovenance/prov-mcp-local-fs",
+  "version": "0.1.0",
+  "description": "Local filesystem storage MCP server for W3C PROV records — for development, testing, and offline use",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "prov-mcp-local-fs": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "license": "MIT",
+  "files": ["dist"]
+}

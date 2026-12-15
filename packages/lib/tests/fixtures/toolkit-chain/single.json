@@ -1,0 +1,17 @@
+{
+  "chain": [
+    {
+      "data_hash": "1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a",
+      "owner": "0x742d35Cc6634C0532925a3b844Bc454e4438f44e",
+      "timestamp": 1700000000,
+      "data_type": "dataset",
+      "storage_ref": "9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f",
+      "status": 0,
+      "accessors": [],
+      "transformations": [],
+      "parents": []
+    }
+  ],
+  "depth": 1,
+  "root": "1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a"
+}

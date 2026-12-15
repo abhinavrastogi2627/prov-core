@@ -1,0 +1,55 @@
+{
+  "chain": [
+    {
+      "data_hash": "3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c",
+      "owner": "0x8ba1f109551bD432803012645Ac136ddd64DBA72",
+      "timestamp": 1700000200,
+      "data_type": "model",
+      "storage_ref": null,
+      "status": 0,
+      "accessors": [],
+      "transformations": [],
+      "parents": [
+        "2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b"
+      ]
+    },
+    {
+      "data_hash": "2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b",
+      "owner": "0x742d35Cc6634C0532925a3b844Bc454e4438f44e",
+      "timestamp": 1700000100,
+      "data_type": "dataset",
+      "storage_ref": null,
+      "status": 0,
+      "accessors": [],
+      "transformations": [
+        {
+          "description": "Trained a classifier",
+          "new_data_hash": "3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c"
+        }
+      ],
+      "parents": [
+        "1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a"
+      ]
+    },
+    {
+      "data_hash": "1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a",
+      "owner": "0x742d35Cc6634C0532925a3b844Bc454e4438f44e",
+      "timestamp": 1700000000,
+      "data_type": "dataset",
+      "storage_ref": "9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f9f",
+      "status": 0,
+      "accessors": [
+        "0x8ba1f109551bD432803012645Ac136ddd64DBA72"
+      ],
+      "transformations": [
+        {
+          "description": "Filtered and deduplicated",
+          "new_data_hash": "2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b"
+        }
+      ],
+      "parents": []
+    }
+  ],
+  "depth": 3,
+  "root": "3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c"
+}

@@ -1,0 +1,28 @@
+
+Provenance Chain (3 records):
+═══════════════════════════════════
+
+┌─── [1] Original ───
+│  Hash:   3c3c3c3c3c3c...3c3c3c3c
+│  Type:   model
+│  Owner:  0x8ba1f109...BA72
+│  Status: ACTIVE
+│
+└────────────────────────────
+
+┌─── [2] Derived ───
+│  Hash:   2b2b2b2b2b2b...2b2b2b2b
+│  Type:   dataset
+│  Owner:  0x742d35Cc...f44e
+│  Status: ACTIVE
+│
+└──── -> [Trained a classifier] ────
+
+┌─── [3] Derived ───
+│  Hash:   1a1a1a1a1a1a...1a1a1a1a
+│  Type:   dataset
+│  Storage: 9f9f9f9f9f9f...9f9f9f9f
+│  Owner:  0x742d35Cc...f44e
+│  Status: ACTIVE
+│
+└──── -> [Filtered and deduplicated] ────

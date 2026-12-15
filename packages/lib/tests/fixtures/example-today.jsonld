@@ -1,0 +1,133 @@
+{
+  "@context": {
+    "prov": "http://www.w3.org/ns/prov#",
+    "note": "https://example.org/ns/fieldnotes#",
+    "tool": "https://example.org/ns/agents#",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "note:record/reading-0042",
+      "@type": [
+        "prov:Bundle",
+        "prov:Entity"
+      ],
+      "prov:generatedAtTime": {
+        "@value": "2025-03-10T12:00:00Z",
+        "@type": "xsd:dateTime"
+      },
+      "note:covers": {
+        "@id": "note:reading-0042"
+      },
+      "note:standalone": true
+    },
+    {
+      "@id": "note:reading-0042",
+      "@type": [
+        "prov:Entity",
+        "note:GaugeReading"
+      ],
+      "note:noteType": "observation",
+      "note:station": "river-gauge-7",
+      "note:state": "current",
+      "note:reviewed": "yes",
+      "note:checksum": "sha256:example-checksum-reading-0042",
+      "prov:generatedAtTime": {
+        "@value": "2025-03-03T07:00:00Z",
+        "@type": "xsd:dateTime"
+      },
+      "odrl:hasPolicy": {
+        "@type": "odrl:Set",
+        "odrl:permission": [
+          {
+            "odrl:action": "odrl:use",
+            "odrl:duty": [
+              {
+                "odrl:action": "odrl:attribute"
+              },
+              {
+                "odrl:action": "odrl:shareAlike"
+              }
+            ]
+          }
+        ]
+      },
+      "note:tags": [
+        "hydrology",
+        "river",
+        "gauge",
+        "water-level",
+        "observation",
+        "morning",
+        "station-7",
+        "manual",
+        "calibrated"
+      ],
+      "note:reviewBy": "2025-06-30",
+      "prov:hadPrimarySource": {
+        "@id": "https://example.org/stations/river-gauge-7/readings/2025-03-03"
+      }
+    },
+    {
+      "@id": "note:act/reading-0042-written",
+      "@type": [
+        "prov:Activity",
+        "note:Record"
+      ],
+      "prov:startedAtTime": {
+        "@value": "2025-03-03T07:00:00Z",
+        "@type": "xsd:dateTime"
+      },
+      "prov:endedAtTime": {
+        "@value": "2025-03-03T07:00:00Z",
+        "@type": "xsd:dateTime"
+      },
+      "prov:generated": {
+        "@id": "note:reading-0042"
+      }
+    },
+    {
+      "@id": "note:act/lookup-a",
+      "@type": [
+        "prov:Activity",
+        "note:Lookup"
+      ],
+      "prov:startedAtTime": {
+        "@value": "2025-03-05T09:00:00Z",
+        "@type": "xsd:dateTime"
+      },
+      "prov:endedAtTime": {
+        "@value": "2025-03-05T09:00:00Z",
+        "@type": "xsd:dateTime"
+      },
+      "prov:used": {
+        "@id": "note:reading-0042"
+      },
+      "note:batchSize": 3,
+      "note:query": "q-river-level",
+      "note:client": "note:client/field-tablet-1"
+    },
+    {
+      "@id": "note:act/lookup-b",
+      "@type": [
+        "prov:Activity",
+        "note:Lookup"
+      ],
+      "prov:startedAtTime": {
+        "@value": "2025-03-05T09:30:00Z",
+        "@type": "xsd:dateTime"
+      },
+      "prov:endedAtTime": {
+        "@value": "2025-03-05T09:30:00Z",
+        "@type": "xsd:dateTime"
+      },
+      "prov:used": {
+        "@id": "note:reading-0042"
+      },
+      "note:batchSize": 3,
+      "note:query": "q-river-level",
+      "note:client": "note:client/field-tablet-1"
+    }
+  ]
+}
