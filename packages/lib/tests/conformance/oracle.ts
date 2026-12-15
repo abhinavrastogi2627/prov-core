@@ -73,7 +73,7 @@ export function findOracle(): string | null {
 export const SETUP_HINT =
   'The PROV reference implementation is not available, so conformance is unchecked. ' +
   'Install it with:  python3 -m venv .conformance-venv && ' +
-  '.conformance-venv/bin/pip install prov rdflib   ' +
+  '.conformance-venv/bin/pip install prov==3.3.1 rdflib==7.6.0   ' +
   '(or point PROV_CONFORMANCE_PYTHON at an interpreter that has them). ' +
   'See docs/conformance.md.'
 
