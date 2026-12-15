@@ -35,10 +35,12 @@ describe('declared PROV-JSON prefixes', () => {
     expect(() => reference.serialize()).toThrow(/missing:a.*prefix "missing"/s)
   })
 
-  it('checks bundle identifiers in the enclosing scope', () => {
+  it('checks bundle identifiers using inherited and bundle-local prefixes', () => {
     const doc = document()
-    doc.bundle('missing:b').addPrefix('missing', 'http://bundle.example/')
+    const bundle = doc.bundle('missing:b')
     expect(() => doc.serialize()).toThrow(/missing:b.*prefix "missing"/s)
+    bundle.addPrefix('missing', 'http://bundle.example/')
+    expect(() => doc.serialize()).not.toThrow()
   })
 
   it('inherits parent prefixes and accepts bundle-local prefixes without leaking them', () => {

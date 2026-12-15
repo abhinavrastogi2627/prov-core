@@ -120,3 +120,16 @@ describe.skipIf(!oracleAvailable)('declared prefix conformance', () => {
     expect(verdict.ok).toBe(true)
   })
 })
+
+
+describe.skipIf(!oracleAvailable)('bundle identifier prefix conformance', () => {
+  it('resolves a bundle identifier against declarations inside that bundle', () => {
+    const doc = new ProvDocument()
+    const bundle = doc.bundle('local:b')
+    bundle.addPrefix('local', 'http://bundle.example/')
+    bundle.entity('local:e')
+    const verdict = askOracleOne({ name: 'local-bundle-id', format: 'json', content: doc.serialize() })
+    expect(verdict.error).toBeNull()
+    expect(verdict.ok).toBe(true)
+  })
+})

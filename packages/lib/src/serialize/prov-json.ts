@@ -66,11 +66,11 @@ function assertDeclaredPrefixes(
   inherited: ReadonlySet<string> = new Set(['prov', 'xsd']),
 ): void {
   const prefixes = new Set([...inherited, ...Object.keys(body.prefix ?? {})])
-  const check = (name: string, allowBlank = false): void => {
+  const check = (name: string, allowBlank = false, scope = prefixes): void => {
     const colon = name.indexOf(':')
     if (colon < 1) return
     const prefix = name.slice(0, colon)
-    if ((allowBlank && prefix === '_') || prefixes.has(prefix)) return
+    if ((allowBlank && prefix === '_') || scope.has(prefix)) return
     throw new Error(
       `Qualified name "${name}" uses undeclared prefix "${prefix}". ` +
       `Declare it with addPrefix('${prefix}', namespaceURI) before serializing.`,
@@ -80,7 +80,9 @@ function assertDeclaredPrefixes(
     if (section === 'prefix') continue
     if (section === 'bundle') {
       for (const [id, bundle] of Object.entries(body.bundle ?? {})) {
-        check(id, true)
+        // The reference implementation resolves a bundle's ID after reading
+        // its local prefix declarations, as well as those inherited here.
+        check(id, true, new Set([...prefixes, ...Object.keys(bundle.prefix ?? {})]))
         assertDeclaredPrefixes(bundle, prefixes)
       }
       continue
