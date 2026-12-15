@@ -34,6 +34,7 @@ Until the packages are published, import from the built workspace package (insid
 import { ProvDocument, Entity, Activity, Agent } from '@dataprovenance/prov-core'
 
 const doc = new ProvDocument()
+doc.addPrefix('ex', 'http://example.org/')
 
 // Create provenance elements
 const dataset = doc.entity('ex:dataset', { 'prov:type': 'Dataset' })
