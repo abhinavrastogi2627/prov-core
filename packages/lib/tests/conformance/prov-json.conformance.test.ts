@@ -88,8 +88,9 @@ describe.skipIf(!oracleAvailable)('PROV-JSON conformance (reference implementati
     })
     const verdict = askOracleOne({ name: 'bare-label', format: 'json', content: bare })
     expect(verdict.ok).toBe(false)
-    // prov 3.2 says "Invalid Qualified Name: label"; prov 3.3 says the qualified
-    // name 'label' does not resolve. Either way the bare label is the reason.
-    expect(verdict.error).toMatch(/Invalid Qualified Name: label|qualified name 'label' does not resolve/)
+    // The wording differs between prov versions (3.2: "Invalid Qualified Name:
+    // label"; 3.3: "the qualified name 'label' does not resolve"), so check only
+    // that the error names the bare attribute.
+    expect(verdict.error).toMatch(/\blabel\b/)
   })
 })

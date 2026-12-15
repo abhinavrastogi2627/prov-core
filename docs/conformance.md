@@ -21,7 +21,7 @@ python3 -m venv .conformance-venv
 npm test
 ```
 
-CI installs the same versions (`.github/workflows/ci.yml`), so a new upstream release cannot change the result on its own. When you move to newer versions, change both places together.
+CI installs the same versions (`.github/workflows/ci.yml`), so a new upstream release cannot change the result on its own. When you move to newer versions, change all three places together: `ci.yml`, this page, and the setup hint in `packages/lib/tests/conformance/oracle.ts`.
 
 The harness finds an interpreter in this order:
 
