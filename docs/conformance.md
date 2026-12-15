@@ -17,9 +17,11 @@ we produce are handed to them, and the build fails if they refuse.
 
 ```bash
 python3 -m venv .conformance-venv
-.conformance-venv/bin/pip install prov rdflib
+.conformance-venv/bin/pip install prov==3.3.1 rdflib==7.6.0
 npm test
 ```
+
+CI installs the same versions (`.github/workflows/ci.yml`), so a new upstream release cannot change the result on its own. When you move to newer versions, change both places together.
 
 The harness finds an interpreter in this order:
 
