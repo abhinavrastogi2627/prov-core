@@ -52,7 +52,7 @@ export async function list(baseDir: string, input: ListInput = {}): Promise<List
     try {
       if (!(await stat(recordPath)).isFile()) continue
     } catch (err) {
-      if ((err as NodeJS.ErrnoException).code === 'ENOENT') continue
+      if (['ENOENT', 'ENOTDIR'].includes((err as NodeJS.ErrnoException).code ?? '')) continue
       throw err
     }
     const metadata = await readMetadata(metadataPath)

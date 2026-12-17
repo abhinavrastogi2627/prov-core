@@ -35,3 +35,8 @@ it('does not mistake unrelated empty directories for stored records', async () =
   await mkdir(join(base, 'provenance/unrelated'), { recursive: true })
   expect((await list(base)).total).toBe(0)
 })
+it('lists healthy records alongside unrelated files', async () => {
+  await store(base, { record: '{}', id: 'healthy' })
+  await writeFile(join(base, 'provenance/.DS_Store'), 'unrelated')
+  expect((await list(base)).references.map(entry => entry.id)).toEqual(['healthy'])
+})
